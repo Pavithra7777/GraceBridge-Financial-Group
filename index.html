@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GraceBridge Financial Group</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f9ff;
+    color:#1e293b;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 8%;
+    background:#ffffff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.logo span{
+    color:#2563eb;
+}
+
+/* HERO */
+.hero{
+    min-height:88vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:60px 8%;
+    background:
+    linear-gradient(rgba(15,23,42,0.75), rgba(15,23,42,0.75)),
+    url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:58px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.8;
+    color:#dbeafe;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#2563eb;
+    color:white;
+    padding:16px 34px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+/* SECTION */
+.section{
+    padding:80px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:45px;
+    color:#0f172a;
+}
+
+/* ABOUT */
+.about-card{
+    background:white;
+    padding:40px;
+    border-radius:24px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about-card p{
+    font-size:18px;
+    line-height:1.9;
+    color:#475569;
+}
+
+/* SERVICES */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:white;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+}
+
+.service-card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.service-card p{
+    color:#64748b;
+    line-height:1.7;
+}
+
+/* CONTACT */
+.contact-card{
+    background:white;
+    padding:40px;
+    border-radius:24px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.08);
+}
+
+.contact-card p{
+    margin:12px 0;
+    font-size:17px;
+    color:#334155;
+}
+
+iframe{
+    width:100%;
+    height:350px;
+    border:0;
+    border-radius:20px;
+    margin-top:25px;
+}
+
+/* FOOTER */
+footer{
+    background:#0f172a;
+    color:#cbd5e1;
+    text-align:center;
+    padding:30px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">
+        GraceBridge <span>Financial Group</span>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Building Financial Confidence for Your Future</h1>
+
+        <p>
+            GraceBridge Financial Group provides reliable and professional
+            financial services designed to help individuals and businesses
+            make smarter financial decisions and build long-term stability.
+        </p>
+
+        <a href="tel:+917305318001" class="btn">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+
+    <h2 class="title">About Us</h2>
+
+    <div class="about-card">
+
+        <p>
+            GraceBridge Financial Group is committed to delivering
+            trusted financial solutions tailored to meet the evolving
+            needs of individuals and businesses. Our focus is on
+            providing transparent guidance, financial planning,
+            advisory support, and long-term value creation.
+            <br><br>
+            We believe in empowering our clients with financial clarity,
+            helping them navigate opportunities with confidence and
+            strategic insight.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+<section class="section">
+
+    <h2 class="title">Our Financial Services</h2>
+
+    <div class="grid">
+
+        <div class="service-card">
+            <h3>Financial Consulting</h3>
+            <p>Professional guidance for better financial planning.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Investment Advisory</h3>
+            <p>Helping clients make informed investment decisions.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Business Financial Support</h3>
+            <p>Strategic financial assistance for businesses.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Wealth Planning</h3>
+            <p>Solutions focused on long-term financial growth.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+
+    <h2 class="title">Contact Us</h2>
+
+    <div class="contact-card">
+
+        <p><strong>Company:</strong> GraceBridge Financial Group</p>
+
+        <p>
+            <strong>Address:</strong><br>
+            110, Mount Poonamallee Rd,<br>
+            Porur, Chennai,<br>
+            Tamil Nadu 600116
+        </p>
+
+        <p><strong>Phone:</strong> +91 73053 18001</p>
+
+        <p><strong>Email:</strong> gracebridgefinancialgroup@gmail.com</p>
+
+        <a href="tel:+917305318001" class="btn">
+            Call Now
+        </a>
+
+        <!-- Single red pin map -->
+        <iframe
+        src="https://www.google.com/maps?q=13.0389,80.1548&z=18&output=embed"
+        loading="lazy"
+        allowfullscreen>
+        </iframe>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 GraceBridge Financial Group | All Rights Reserved
+</footer>
+
+</body>
+</html>
